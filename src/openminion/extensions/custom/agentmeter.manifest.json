@@ -1,0 +1,28 @@
+{
+  "id": "example.agentmeter",
+  "name": "Agentmeter Plugin",
+  "version": "0.1.24",
+  "description": "Scaffolded plugin manifest.",
+  "config_schema": {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      }
+    },
+    "additionalProperties": false
+  },
+  "trust_tier": "local-dev",
+  "provenance": {
+    "source": "local-path",
+    "uri": "",
+    "publisher": "",
+    "checksum": "",
+    "verified": false
+  },
+  "requested_capabilities": [
+    "message.inbound.read",
+    "message.outbound.modify"
+  ]
+}
